@@ -1,0 +1,29 @@
+class AppStrings {
+  static const String appName = 'TaskTogether';
+  static const String login = 'Login';
+  static const String register = 'Register';
+  static const String username = 'Username';
+  static const String password = 'Password';
+  static const String email = 'Email Address';
+  static const String firstName = 'First Name';
+  static const String lastName = 'Last Name';
+  static const String forgotPassword = 'Forgot Password?';
+  static const String rememberMe = 'Remember me';
+  static const String noAccount = "Don't have an account? ";
+  static const String createAccount = 'Create an Account';
+  static const String hasAccount = 'Already have an account? ';
+  static const String logIn = 'Log in';
+  static const String createMyAccount = 'Create My Account';
+  static const String dashboard = 'Dashboard';
+  static const String tasks = 'Tasks';
+  static const String team = 'Team';
+  static const String messages = 'Messages';
+  static const String notifications = 'Notifications';
+  static const String profile = 'Profile';
+  static const String logout = 'Logout';
+  static const String welcomeBack = 'Welcome Back';
+  static const String kanbanBoard = 'Kaban Board';
+  static const String pending = 'Pending';
+  static const String inProgress = 'In Progress';
+  static const String completed = 'Completed';
+}

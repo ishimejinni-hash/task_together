@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "494098346599",
+    "project_id": "tasktogether-26f9d",
+    "storage_bucket": "tasktogether-26f9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494098346599:android:ffab630a9c853512ce9ac2",
+        "android_client_info": {
+          "package_name": "com.example.tasktogether"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC55WWblzrXJd8vBPoyoKhDFtE3rhggweE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
