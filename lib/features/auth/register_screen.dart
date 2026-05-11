@@ -87,7 +87,7 @@ class _RegisterScreenState extends State<RegisterScreen>
 
     setState(() => _isLoading = true);
 
-    // TODO: Replace with your actual registration logic (e.g. FirebaseAuth)
+    // TODO: Replace with actual registration logic
     await Future.delayed(const Duration(seconds: 2));
 
     if (mounted) {
@@ -179,7 +179,7 @@ class _RegisterScreenState extends State<RegisterScreen>
   }
 }
 
-// ── Wide layout ───────────────────────────────────────────────────────────────
+// Wide layout
 
 class _WideLayout extends StatelessWidget {
   const _WideLayout({
@@ -259,7 +259,7 @@ class _WideLayout extends StatelessWidget {
   }
 }
 
-// ── Narrow layout ─────────────────────────────────────────────────────────────
+//  Narrow layout 
 
 class _NarrowLayout extends StatelessWidget {
   const _NarrowLayout({
@@ -290,7 +290,7 @@ class _NarrowLayout extends StatelessWidget {
   }
 }
 
-// ── Stat badge ────────────────────────────────────────────────────────────────
+//  Stat badge
 
 class _StatBadge extends StatelessWidget {
   const _StatBadge({required this.icon, required this.label});
@@ -321,7 +321,7 @@ class _StatBadge extends StatelessWidget {
   }
 }
 
-// ── Form content ──────────────────────────────────────────────────────────────
+//  Form content
 
 class _FormContent extends StatelessWidget {
   const _FormContent({

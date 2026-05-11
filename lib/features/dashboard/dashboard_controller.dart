@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-// ── Models ────────────────────────────────────────────────────────────────────
+//Models
 
 class NavItem {
   const NavItem({
@@ -49,11 +49,10 @@ class TeamMember {
   final Color avatarColor;
 }
 
-// ── Controller ────────────────────────────────────────────────────────────────
+// Controller
 
 class DashboardController extends GetxController {
-  // ── Navigation ──────────────────────────────────────────────────────────────
-  // Plain int, updated via update() for GetBuilder compatibility
+  // Navigation 
   int selectedIndex = 0;
 
   void selectNav(int index) {
@@ -61,7 +60,7 @@ class DashboardController extends GetxController {
     update(); // triggers GetBuilder rebuilds
   }
 
-  // ── Nav items ───────────────────────────────────────────────────────────────
+  // Nav items 
   final List<NavItem> navItems = const [
     // OVERVIEW
     NavItem(icon: Icons.dashboard_outlined,     label: 'Dashboard'),
@@ -82,7 +81,7 @@ class DashboardController extends GetxController {
     NavItem(icon: Icons.settings_outlined,      label: 'Settings',           section: 'SYSTEM'),
   ];
 
-  // ── Kanban data ─────────────────────────────────────────────────────────────
+  //Kanban data
   final List<KanbanCard> pendingCards = const [
     KanbanCard(
       title: 'Photography',
@@ -134,7 +133,7 @@ class DashboardController extends GetxController {
     ),
   ];
 
-  // ── Pie chart data ──────────────────────────────────────────────────────────
+  // Pie chart data 
   final List<PieSlice> pieSlices = const [
     PieSlice(value: 30, color: Color(0xFF2DC9A0), label: 'Trisha'),
     PieSlice(value: 20, color: Color(0xFF3B82F6), label: 'Blanca'),
@@ -143,7 +142,7 @@ class DashboardController extends GetxController {
     PieSlice(value: 15, color: Color(0xFF8B5CF6), label: 'Tristan'),
   ];
 
-  // ── Team members ────────────────────────────────────────────────────────────
+  // Team members 
   final List<TeamMember> teamMembers = const [
     TeamMember(name: 'Trisha Mae Mabini', role: 'Chapter 3, UI Design',    status: 'IN PROGRESS', avatarColor: Color(0xFF2DC9A0)),
     TeamMember(name: 'Bianca Ramirez',     role: 'Chapter 3 Documentation', status: 'IN PROGRESS', avatarColor: Color(0xFF3B82F6)),
@@ -152,8 +151,7 @@ class DashboardController extends GetxController {
     TeamMember(name: 'Tristan Liwanag',     role: 'General Objectives',      status: 'IN PROGRESS', avatarColor: Color(0xFF2DC9A0)),
   ];
 
-  // ── Filter / dropdown ───────────────────────────────────────────────────────
-  // Keep as .obs so the Obx in the dropdown still works fine
+  // Filter / dropdown 
   final selectedMemberFilter = 'SELECT'.obs;
 
   void setMemberFilter(String value) => selectedMemberFilter.value = value;
@@ -168,7 +166,7 @@ class DashboardController extends GetxController {
   List<String> get memberFilterOptions =>
       ['SELECT', ...teamMembers.map((m) => m.name)];
 
-  // ── Logout ──────────────────────────────────────────────────────────────────
+  // Logout 
   void logout() {
     Get.offAllNamed('/login');
   }

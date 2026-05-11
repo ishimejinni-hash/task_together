@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'dashboard_controller.dart';
 
-// ── Dashboard Screen ──────────────────────────────────────────────────────────
+// Dashboard Screen
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key});
@@ -28,7 +28,7 @@ class DashboardScreen extends StatelessWidget {
       );
     }
 
-    // Mobile: hamburger + drawer
+   
     return Scaffold(
       backgroundColor: const Color(0xFFF3F4F6),
       appBar: AppBar(
@@ -65,7 +65,7 @@ class DashboardScreen extends StatelessWidget {
   }
 }
 
-// ── Sidebar ───────────────────────────────────────────────────────────────────
+//  Sidebar
 
 class _Sidebar extends StatelessWidget {
   const _Sidebar({required this.controller, this.isDrawer = false});
@@ -211,7 +211,7 @@ class _Sidebar extends StatelessWidget {
   }
 }
 
-// ── Dashboard content ─────────────────────────────────────────────────────────
+// Dashboard 
 
 class _DashboardContent extends StatelessWidget {
   const _DashboardContent({required this.controller});
@@ -417,7 +417,7 @@ class _DashboardContent extends StatelessWidget {
   }
 }
 
-// ── Kanban column ─────────────────────────────────────────────────────────────
+// Kanban column
 
 class _KanbanColumn extends StatelessWidget {
   const _KanbanColumn({
@@ -526,7 +526,7 @@ class _KanbanCardWidget extends StatelessWidget {
   }
 }
 
-// ── Pie chart ─────────────────────────────────────────────────────────────────
+// Pie chart
 
 class _PieChartWidget extends StatelessWidget {
   const _PieChartWidget({required this.slices});
@@ -603,7 +603,7 @@ class _PiePainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
 
-// ── Team member row ───────────────────────────────────────────────────────────
+// Team member row
 
 class _TeamMemberRow extends StatelessWidget {
   const _TeamMemberRow({required this.member});
@@ -674,8 +674,6 @@ class _TeamMemberRow extends StatelessWidget {
   }
 }
 
-// ── Stub page ─────────────────────────────────────────────────────────────────
-
 class _StubPage extends StatelessWidget {
   const _StubPage({required this.label});
   final String label;
@@ -704,7 +702,6 @@ class _StubPage extends StatelessWidget {
   }
 }
 
-// ── Logo ──────────────────────────────────────────────────────────────────────
 
 class _TTLogo extends StatelessWidget {
   const _TTLogo();
