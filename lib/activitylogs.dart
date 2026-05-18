@@ -392,6 +392,10 @@ class Sidebar extends StatelessWidget {
             sectionTitle("UPDATES"),
             menuItem( Icons.notifications_none, "Notification", ),
 
+            const SizedBox(height: 20),
+            sectionTitle("APPROVAL"),
+            menuItem( Icons.more_horiz, "Pending Approval", ),
+
             const SizedBox( height: 20),
 
             sectionTitle( "MONITORING"),

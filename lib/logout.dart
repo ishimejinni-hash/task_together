@@ -89,7 +89,6 @@ class _LoginPageState extends State<LoginPage> {
             children: [
               const SizedBox(height: 20),
 
-              /// LOGO
               const Text(
                 "TASK\nTOGETHER",
                 textAlign: TextAlign.center,
@@ -293,8 +292,7 @@ class _LoginPageState extends State<LoginPage> {
                             ),
                             children: [
                               TextSpan(
-                                text:
-                                    "Don't have an account? ",
+                                text: "Don't have an account? ",
                               ),
                               TextSpan(
                                 text:
